@@ -6,7 +6,7 @@ CptS 323
 
 Personal Project Proposal
 
-	For my personal project, I want to implement a way to determine the best strategy to calculate phi and theta for the missile launcher. Depending on the data received by the target file, the program will need to know how to detect enemy targets and fire. 
+For my personal project, I want to implement a way to determine the best strategy to calculate phi and theta for the missile launcher. Depending on the data received by the target file, the program will need to know how to detect enemy targets and fire. 
 
 The design pattern I propose to use is the strategy method. Strategy method will determine with use of a simple algorithm which strategy is best to use in the given situation. The strategies I see needing to be addressed currently are: using the rectangular coordinates from the target file or using the image from the camera to detect targets.
 
